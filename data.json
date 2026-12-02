@@ -407,6 +407,19 @@
             "url": "https://github.com/abdullah-erturk/SecureBoot-Grub2FM-Suite"
           }
         ]
+      },
+      {
+        "title": "WinBoot Studio",
+        "icon": "fa-solid fa-compact-disc",
+        "desc_tr": "Windows Kurulum, WinPE ve Windows To Go için önyüklenebilir USB oluşturucu\n",
+        "desc_en": "Bootable USB creator for Windows Setup, WinPE and Windows To Go",
+        "links": [
+          {
+            "type": "github",
+            "url": "https://github.com/abdullah-erturk/WinBoot-Studio"
+          }
+        ],
+        "pinOrder": 5
       }
     ]
   },
