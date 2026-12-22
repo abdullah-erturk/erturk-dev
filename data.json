@@ -24,6 +24,18 @@
         "pinOrder": 1
       },
       {
+        "title": "NetPulse Monitor",
+        "icon": "fa-solid fa-heart-pulse",
+        "desc_tr": "Hedef cihazlara ajan kurmadan 7/24 çalışan, çok protokollü kurumsal ağ izleme ve e-posta bildirim servisi",
+        "desc_en": "Agentless 24/7 multi-protocol network monitoring and automated e-mail alerting Windows service",
+        "links": [
+          {
+            "type": "github",
+            "url": "https://github.com/abdullah-erturk/NetPulse-Monitor-v2"
+          }
+        ]
+      },
+      {
         "title": "Ping Monitor Enterprise",
         "icon": "fa-solid fa-heart-pulse",
         "desc_tr": "Birden fazla ağ cihazını aynı anda izleyen, bağlantı durumunu ve gecikmesini gerçek zamanlı gösteren araç.",
