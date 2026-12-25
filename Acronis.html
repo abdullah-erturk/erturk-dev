@@ -467,7 +467,7 @@
 <body>
     <div class="container">
         <header>
-            <h1>Acronis True Image 2026 Launcher v4 x64</h1>
+            <h1>Acronis True Image 2026 Launcher v5 x64</h1>
             <p class="subtitle">WinPE & Windows</p>
             <div
                 style="margin-top: 5px; display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-bottom: 30px;">
@@ -539,7 +539,7 @@
                 </p>
                 <ul style="font-size: 0.9rem; color: var(--text-dim);">
                     <li><strong>Statik Temizlik vs Davranışsal Engelleme:</strong> Başlatıcı dosyası taranırken Defender tarafında tamamen temiz görünmektedir. Ancak dosya çalıştırıldığında Acronis'in ihtiyaç duyduğu filtre sürücülerini (<code>fltmc load</code>) ve kernel servislerini dinamik olarak sisteme enjekte ederken Defender'ın sezgisel motoru (ML) bu davranışı şüpheli görüp süreci bloklamaktadır. Bu yöntem, dosya bazlı değil davranışsal engellemeyi aşmak için eklenmiştir.</li>
-                    <li><strong>Dinamik ve Bağımsız İsim Desteği:</strong> Sabit bir klasör yolu yerine <code>$EXEFILE</code> değişkeni kullanılmıştır. Bu sayede derlenmiş dosyanın adı kullanıcı tarafından ne olarak değiştirilirse değiştirilsin (örn. <code>Acronis_v4.exe</code>, <code>Launcher.exe</code>), uygulama kendi adını dinamik olarak algılar ve sürecini Defender'a tanıtır.</li>
+                    <li><strong>Dinamik ve Bağımsız İsim Desteği:</strong> Sabit bir klasör yolu yerine <code>$EXEFILE</code> değişkeni kullanılmıştır. Bu sayede derlenmiş dosyanın adı kullanıcı tarafından ne olarak değiştirilirse değiştirilsin (örn. <code>Acronis_v5.exe</code>, <code>Launcher.exe</code>), uygulama kendi adını dinamik olarak algılar ve sürecini Defender'a tanıtır.</li>
                     <li><strong>Geçici ve Temiz Çalışma Prensibi:</strong> Kalıcı kural veya kayıt defteri artığı bırakmamak adına dışlama yalnızca başlatıcı çalıştığı süreçte aktif kalır, çıkışta anında silinir. WinPE ortamlarında ise Defender varsayılan olarak aktif olmadığından bu adım pasif geçer.</li>
                 </ul>
             </div>
@@ -554,7 +554,7 @@
                 </p>
                 <ul style="font-size: 0.9rem; color: var(--text-dim);">
                     <li><strong>Static Cleanliness vs Behavioral Blocking:</strong> The launcher binary appears completely clean during static AV scans. However, upon execution, as it dynamically loads required filter drivers (<code>fltmc load</code>) and kernel services, Defender's behavioral heuristic engine flags this activity as suspicious and terminates execution. This method is implemented specifically to resolve runtime behavioral blocks.</li>
-                    <li><strong>Dynamic & Independent Naming Support:</strong> Instead of a fixed directory path, the <code>$EXEFILE</code> variable is utilized. Regardless of how the compiled executable is renamed by the user (e.g. <code>Acronis_v4.exe</code>, <code>Launcher.exe</code>), the app dynamically detects its own name and registers its process with Defender.</li>
+                    <li><strong>Dynamic & Independent Naming Support:</strong> Instead of a fixed directory path, the <code>$EXEFILE</code> variable is utilized. Regardless of how the compiled executable is renamed by the user (e.g. <code>Acronis_v5.exe</code>, <code>Launcher.exe</code>), the app dynamically detects its own name and registers its process with Defender.</li>
                     <li><strong>Transient & Clean Operation Principle:</strong> To prevent leaving permanent rules or registry clutter, the exclusion stays active strictly while the launcher runs and is purged upon exit. In WinPE environments where Defender is absent, this step is automatically bypassed.</li>
                 </ul>
             </div>
@@ -632,7 +632,7 @@ pause</pre>
             <p style="margin-top: 5px;"><b>Compatibility:</b> Tested with Acronis True Image <b>2026</b>. Older versions (2025 and earlier) have not been tested. Verified on Live Windows 10 and Windows 11.</p>
             <p style="margin-top: 15px;"><b>Not:</b> Live Windows'ta çıkıştan sonra <code>fltsrv</code> ve <code>snapman</code> sürücüleri yeniden başlatmaya kadar bellekte kalabilir (servisleri silinmek üzere işaretlenir). Bu normaldir; başlatıcıyı tekrar çalıştırmayı etkilemez.</p>
             <p style="margin-top: 5px;"><b>Note:</b> On Live Windows, the <code>fltsrv</code> and <code>snapman</code> drivers may stay loaded until the next reboot after exit (their services are marked for deletion). This is normal and does not affect running the launcher again.</p>
-            <p style="margin-top: 15px;"><b>VirusTotal:</b> <a href="https://www.virustotal.com/gui/file/734814555418262069ec917d1c3bb5772255c214f7d60acba3bedf4dd20b42ce" target="_blank" style="color: var(--primary);">Tarama raporu / Scan report</a> · Rapor tarihi / Report date: <b>21.10.2026</b></p>
+            <p style="margin-top: 15px;"><b>VirusTotal:</b> <a href="https://www.virustotal.com/gui/file/128bcb1a361bff5eafb85b6b272723145f48471d12588fb38f459d7712733c6d" target="_blank" style="color: var(--primary);">Tarama raporu / Scan report</a> · Rapor tarihi / Report date: <b>24.12.2026</b></p>
             <p style="margin-top: 15px;"><b>Gelecek Sürümler:</b> Sürüm tespiti yapılmadığı ve sürücüler <code>Drivers\</code> klasöründen dinamik yüklendiği için, bu başlatıcının Acronis'in sonraki sürümlerinde de çalışma ihtimali yüksektir (klasör yapısı aynı kaldığı sürece).</p>
             <p style="margin-top: 5px;"><b>Future Versions:</b> Since there is no version detection and drivers are loaded dynamically from the <code>Drivers\</code> folder, this launcher is very likely to work with future Acronis versions as well (as long as the folder structure stays the same).</p>
             <p style="margin-top: 15px;"><b>Teknik Not:</b> Bu başlatıcı; hem saf (stock) hem de modifiye edilmiş tüm WinPE (Sergei, Anhdv, BlueCon, ActiveData vb.) ve Windows sürümleriyle tam uyumludur. <code>UpperFilters</code> değerini doğru <code>REG_MULTI_SZ</code> tipiyle (reg import) yazarak sürücü yükleme hatalarını (0x100005) giderir. Önceki sürümdeki gömülü dosyalar, sürüm-özel lisans blokları ve kök sertifika kurulumu kaldırılmıştır. <b>Online Windows ortamında geri yükleme yapılamaz, bu işlem için WinPE gereklidir.</b></p>
